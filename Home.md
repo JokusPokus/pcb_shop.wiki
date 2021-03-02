@@ -1,5 +1,7 @@
 Welcome to the pcb_shop wiki!
 
+## API 
+[URI naming guidelines](https://restfulapi.net/resource-naming/)
 
 ## External ressources:
 [Miro API Overview](https://miro.com/app/board/o9J_lUdzNGQ=/)
