@@ -4,13 +4,14 @@
 * We use GitHub's issue tracking functionality, namely the inbuilt Kanban board.
 
 ## Git
-* The master branch should only contain code that is entirely stable. 
-* On the parallel branch named develop we keep code that is not necessarily always stable, 
+* The `master` branch should only contain code that is entirely stable. 
+* On the parallel branch named `develop` we keep code that is not necessarily always stable, 
 but whenever it gets to a stable state, it can be merged into master. It’s used to pull in topic branches when
 they’re ready, to make sure they pass all the tests and don’t introduce bugs.
+* When working on an issue, open a branch called `issue-{number}`. Once resolved, merge to `develop` branch.
 * Avoid working on the same branch simultaneously. If not avoidable, communicate very well. 
 * Each pull request is reviewed by a peer, and suggested changes are checked by the original author, who then merges
-the feature branch into the master.
+the feature branch into the `master`.
 * We will follow [this workflow guideline](https://sandofsky.com/workflow/git-workflow/).
 
 ## Code reviews
