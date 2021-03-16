@@ -6,7 +6,6 @@
 CREATE USER web_app WITH PASSWORD '123456';
 CREATE DATABASE pcb_shop_dev;
 ```
- 3. done
 
 ## Setup DEV Environment:
  1. add dev settings in `pcb_shop/pcb_shop/settings/dev.py`
