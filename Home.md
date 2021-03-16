@@ -3,6 +3,8 @@ Welcome to the pcb_shop wiki!
 ## API 
 [URI naming guidelines](https://restfulapi.net/resource-naming/)
 
+[Django-Rest-Framework](https://www.django-rest-framework.org/)
+
 ## External ressources:
 [Miro API Overview](https://miro.com/app/board/o9J_lUdzNGQ=/)
   
