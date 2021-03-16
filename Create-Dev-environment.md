@@ -5,10 +5,13 @@
 ```sql
 CREATE USER web_app WITH PASSWORD '123456';
 CREATE DATABASE pcb_shop_dev;
+GRANT CONNECT ON DATABASE pcb_shop_dev TO web_app;
+GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO web_app;
 ```
 
+
 ## Setup DEV Environment:
- 1. add dev settings in `pcb_shop/pcb_shop/settings/dev.py`
+ 1. create `pcb_shop/pcb_shop/settings/dev.py` and add:
 ```yaml
 DATABASES = {
     'default': {
@@ -21,14 +24,23 @@ DATABASES = {
     }
 }
 ```
- 2. export settings with 
+ 2. point Django to the correct settings file with:
+
+(Linux / iOS)
 ```bash
 export DJANGO_SETTINGS_MODULE=pcb_shop.settings.dev
 ```
+
+(Windows)
+```bash
+set DJANGO_SETTINGS_MODULE=pcb_shop.settings.dev
+```
+
  3. make migrations with 
 ```bash 
 python manage.py makemigrations 
 ```
+
  4. migrate with 
 ```bash 
 python manage.py migrate 
