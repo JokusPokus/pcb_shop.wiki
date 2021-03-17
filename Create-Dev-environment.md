@@ -50,7 +50,7 @@ python manage.py migrate
 python manage.py runserver 
 ```
 
-## 5. Allow Django to create Test Database:
+## Allow Django to create Test Database:
 1. Open postgres in terminal and run:
 ```bash 
 ALTER USER web_app CREATEDB;
