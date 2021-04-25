@@ -55,6 +55,3 @@ python manage.py runserver
 ```bash 
 ALTER USER web_app CREATEDB;
 ```
-
-
-
