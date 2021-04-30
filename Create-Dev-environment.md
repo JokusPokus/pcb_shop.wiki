@@ -45,6 +45,12 @@ python manage.py makemigrations
 ```bash 
 python manage.py migrate 
 ```
+
+5. (Optional:) Populate database with dummy data
+```bash
+python manage.py populate_db
+```
+
 ## Run Server:
 ```bash 
 python manage.py runserver 
