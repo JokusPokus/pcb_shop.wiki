@@ -34,6 +34,8 @@ Contains custom management commands, such as a command to populate the database 
 
 The RESTful API is implemented with [Django REST Framework](https://www.django-rest-framework.org/), a popular library to reduce boilerplate. An API documentation based on SwaggerUI and the OpenAPI 2.0 specification can be obtained by setting up a dev environment (--> Create Dev Environment) and going to `http://127.0.0.1:8000/swagger/`.
 
+The API views are defined in the Django app responsible for the respective concern. Each app's views can be found in its `view.py` module. All serializer are stored in the respective app's `serializers.py` module.
+
 ## React.JS Frontend
 
 The frontend is not yet implemented. 
