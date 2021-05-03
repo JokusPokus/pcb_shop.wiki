@@ -5,5 +5,6 @@ This project is not ready to go live yet. I managed to implement much of the fun
 * The price calculator in the `price` app is a dummy class for now. I provided an interface for the API views to work with, but the actual calculation will involve an external validation mechanism w.r.t. to our partner shops. 
 * Security has not been my main concern so far. This will be another exciting topic for next semester :-)
 * Token-based third-party authentication is not implemented yet.
-* The `payment` app contains some models but no API integration yet. I haven't implemented a payment process, which is yet another topic of its own.   
+* The `payment` app contains some models but no API integration yet. I haven't implemented a payment process, which is yet another topic of its own. 
+* The gerber viewer and processor aren't implemented yet.  
 * I simply didn't have time to test the app well. I assume that there will be some minor problems and inconsistencies which I will resolve soon. 
