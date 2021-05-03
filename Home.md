@@ -1,7 +1,10 @@
-Welcome to the pcb_shop wiki!
+# Welcome to the Pcb_Shop Wiki!
 
-## API 
-[URI naming guidelines](https://restfulapi.net/resource-naming/)
+Here we provide information about the PCB Online Shop project, a semester project at CODE University.
+
+For a general overview of the project, please refer to the [Learning Platform](https://app.code.berlin/projects/ckk3whicb20040vl6t99vwblu)
+
+The information in this Wiki is organized in various pages, which you can find on the right.
 
 [Django-REST-Framework](https://www.django-rest-framework.org/)
 
