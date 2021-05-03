@@ -40,4 +40,4 @@ The API views are defined in the Django app responsible for the respective conce
 
 ## React.JS Frontend
 
-The frontend is not yet implemented. 
+The frontend is not yet implemented. For now, Django REST Framework provides a minimalistic UI for the different API routes.
