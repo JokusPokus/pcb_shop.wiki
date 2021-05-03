@@ -1,12 +1,12 @@
 There are three ways to create a development environment:
 
-1. Clone GitHub repo and set up the database server & connection manually
-2. Clone GitHub repo and build Docker container from source code
-3. Copy docker-compose file and pull project image from DockerHub (recommended for quick inspection)
+1. [Clone GitHub repo and set up the database server & connection manually](#manual-setup)
+2. [Clone GitHub repo and build Docker container from source code](#docker-from-source-code)
+3. [Copy docker-compose file and pull project image from DockerHub](#docker-from-dockerhub-image)
 
 Here are detailed instructions for each method:
 
-## Method 1: Manual Set-Up
+## Manual Setup
 
 ### Clone the repository
  1. Create and navigate to a project folder on your local machine (e.g., `pcb_project`) and clone the repository:
@@ -93,7 +93,7 @@ python src/manage.py populate_db
 python src/manage.py runserver 
 ```
 
-## Method 2: Docker from source code
+## Docker from source code
 
 ### Clone the repository
  1. Create and navigate to a project folder on your local machine (e.g., `pcb_project`) and clone the repository:
@@ -121,7 +121,7 @@ docker-compose run web python src/manage.py migrate
 docker-compose run web python src/manage.py populate_db
 ```
 
-## Method 3: Docker from DockerHub image
+## Docker from DockerHub image
 
 ### Create docker-compose file
  1. Download and install [Docker](https://www.docker.com/get-started).
