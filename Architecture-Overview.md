@@ -36,6 +36,8 @@ The RESTful API is implemented with [Django REST Framework](https://www.django-r
 
 The API views are defined in the Django app responsible for the respective concern. Each app's views can be found in its `view.py` module. All serializer are stored in the respective app's `serializers.py` module.
 
+(As a "historical" side-note, [this Miro board](https://miro.com/app/board/o9J_lUdzNGQ=/) shows how we originally conceptualized the API.)
+
 ## React.JS Frontend
 
 The frontend is not yet implemented. 
