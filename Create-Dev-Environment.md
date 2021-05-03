@@ -108,7 +108,7 @@ cd pcb_shop
 ```bash
 docker-compose up
 ```
-This might take several minutes. In the end, the webserver should be running on http://0.0.0.0:8000/ - but the database is not migrated yet.
+This might take several minutes. In the end, the webserver should be running on http://127.0.0.1:8000/ - but the database is not migrated yet.
 
 ### Migrate and populate the database
  1. In an independent process, migrate the database with: 
@@ -154,7 +154,7 @@ services:
 docker-compose up
 ``` 
 
-This might take several minutes. In the end, the webserver should be running on http://0.0.0.0:8000/ - but the database is not migrated yet.
+This might take several minutes. In the end, the webserver should be running on http://127.0.0.1:8000/ - but the database is not migrated yet.
 
 ### Migrate and populate the database
  1. In an independent process, migrate the database with: 
