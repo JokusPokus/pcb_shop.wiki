@@ -6,7 +6,7 @@ For a general overview of the project, please refer to the [Learning Platform](h
 
 The information in this Wiki is organized in various pages, which you can find on the right.
 
-* For a general overview of the functionality and structure of the project, please refer to "Architecture Overview".
+* For a general overview of the functionality and structure of the project, please refer to [[Architecture Overview|Architecture Overview]].
 * The current state of the project is reflected in "Status Quo".
 * I collected information and some remarks on my work related to databases under "Database".
 * Would you like to get the project up and running on your local machine? "Create Dev Environment" tells you how.
