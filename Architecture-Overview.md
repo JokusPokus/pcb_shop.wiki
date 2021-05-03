@@ -1,6 +1,6 @@
 ## Django Backend
 
-The backend is built with the Python framework Django (version 3.1.6). The Django project (to be found in the `src` directory) contains a project folder (`pcb_shop`) with general settings and URL management, as well as several Django applications:
+The backend is built with the Python framework Django (version 3.1.6). The Django project (to be found in the `src` directory) contains a project folder (`pcb_shop`) with general settings and URL management files, as well as several Django applications:
 
 * `user`
 
