@@ -12,3 +12,6 @@ The information in this Wiki is organized in various pages:
 * Would you like to get the project up and running on your local machine? [[Create Dev Environment|Create Dev Environment]] tells you how.
 * Some guidelines for collaboration on this project can be found in the [[How To Collaborate|How To Collaborate]].
 
+### Contributors:
+
+While Jan and I started the PCB Online Shop as a group project, Jan dropped out after a couple of weeks. Hence, I contributed the vast majority of the code. Jan defined some early versions of a few models in the payment and order apps. Also, we worked together on an initial concept of the database architecture, which I then refined and optimized alone.
