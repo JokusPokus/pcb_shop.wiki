@@ -4,7 +4,7 @@ Here I provide information about the PCB Online Shop project, a semester project
 
 For a general overview of the project, please refer to the [Learning Platform](https://app.code.berlin/projects/ckk3whicb20040vl6t99vwblu).
 
-The information in this Wiki is organized in various pages, which you can find on the right.
+The information in this Wiki is organized in various pages:
 
 * For a general overview of the functionality and structure of the project, please refer to [[Architecture Overview|Architecture Overview]].
 * The current state of the project is reflected in [[Status Quo|Status Quo]].
