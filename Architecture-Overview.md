@@ -33,3 +33,7 @@ Contains custom management commands, such as a command to populate the database 
 ## RESTful API
 
 The RESTful API is implemented with [Django REST Framework](https://www.django-rest-framework.org/), a popular library to reduce boilerplate. An API documentation based on SwaggerUI and the OpenAPI 2.0 specification can be obtained by setting up a dev environment (--> Create Dev Environment) and going to `http://127.0.0.1:8000/swagger/`.
+
+## React.JS Frontend
+
+The frontend is not yet implemented. 
