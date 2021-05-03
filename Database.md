@@ -4,7 +4,7 @@ Please find an Entity-Relationship Diagram below (or by following [this link](ht
 
 ![ERD](https://user-images.githubusercontent.com/55152414/116894436-54718480-ac32-11eb-825f-b096241c2f50.png) 
 
-Moreover, I collected some remarks on my work around the SE_05 Relational Databases module.
+Moreover, I collected some remarks on my work around the SE_05 Relational Databases module:
 
 ## What I did
 
