@@ -15,7 +15,7 @@ git clone https://github.com/JokusPokus/pcb_shop.git
 cd pcb_shop
 ```
 
-### Create Virtual Environment
+### Create virtual environment
  1. In the terminal, run:
 ```bash
 virtualenv venv
@@ -78,17 +78,17 @@ export DJANGO_SETTINGS_MODULE=pcb_shop.settings.dev
 set DJANGO_SETTINGS_MODULE=pcb_shop.settings.dev
 ```
 
- 4. Migrate the database with: 
+ 3. Migrate the database with: 
 ```bash 
 python src/manage.py migrate 
 ```
 
-5. Populate database with dummy data:
+ 4. Populate database with dummy data:
 ```bash
 python src/manage.py populate_db
 ```
 
-6. Run Server:
+ 5. Run Server:
 ```bash 
 python src/manage.py runserver 
 ```
