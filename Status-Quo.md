@@ -6,3 +6,4 @@ This project is not ready to go live yet. I managed to implement much of the fun
 * Security has not been my main concern so far. This will be another exciting topic for next semester :-)
 * Token-based third-party authentication is not implemented yet.
 * The `payment` app contains some models but no API integration yet. I haven't implemented a payment process, which is yet another topic of its own.   
+* I simply didn't have time to test the app well. I assume that there will be some minor problems and inconsistencies which I will resolve soon. 
